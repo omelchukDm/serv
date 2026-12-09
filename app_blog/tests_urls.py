@@ -29,4 +29,4 @@ class HomeTests(TestCase):
     def test_articles_list_view_status_code(self):
         url = reverse('articles-list')
         response = self.client.get(url)
-        self.assertE
+        self.assertIn
